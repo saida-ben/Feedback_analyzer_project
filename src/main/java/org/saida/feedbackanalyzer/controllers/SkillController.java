@@ -2,9 +2,7 @@ package org.saida.feedbackanalyzer.controllers;
 
 import java.util.List;
 
-import org.saida.feedbackanalyzer.business.FeedbackService;
 import org.saida.feedbackanalyzer.business.SkillService;
-import org.saida.feedbackanalyzer.models.Feedback;
 import org.saida.feedbackanalyzer.models.Skill;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.ResponseEntity;
@@ -31,5 +29,12 @@ public class SkillController {
 		return service.getAllSkills();
 	}
 	
+	@PostMapping
+	public ResponseEntity<Skill> add(@RequestBody Skill s){
+		service.addSkill(s);
+		ResponseEntity<Skill> response = ResponseEntity.ok(s);
+		return response;
+		
+	}
 
 }

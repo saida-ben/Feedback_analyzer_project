@@ -4,9 +4,7 @@ import java.util.List;
 import java.util.Optional;
 
 import org.saida.feedbackanalyzer.models.Category;
-import org.saida.feedbackanalyzer.models.Feedback;
 import org.saida.feedbackanalyzer.repositories.CategoryRepository;
-import org.saida.feedbackanalyzer.repositories.FeedbackRepository;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 
@@ -24,21 +22,19 @@ public class CategorieServiceJpa implements CategorieService{
 
 	@Override
 	public List<Category> getAllCategorys() {
-		// TODO Auto-generated method stub
 		return categoryRepo.findAll();
 	}
 
 
 	@Override
 	public Optional<Category> getCategoryById(long id) {
-		// TODO Auto-generated method stub
-		return null;
+		return categoryRepo.findById(id);
 	}
 
 
 	@Override
 	public boolean addCategory(Category category) {
-		// TODO Auto-generated method stub
+		categoryRepo.save(category);
 		return false;
 	}
 

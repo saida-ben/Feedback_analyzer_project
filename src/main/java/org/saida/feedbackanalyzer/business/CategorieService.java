@@ -4,7 +4,6 @@ import java.util.List;
 import java.util.Optional;
 
 import org.saida.feedbackanalyzer.models.Category;
-import org.saida.feedbackanalyzer.models.Feedback;
 
 public interface CategorieService {
 

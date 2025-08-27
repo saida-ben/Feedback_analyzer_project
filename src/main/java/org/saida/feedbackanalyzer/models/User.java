@@ -130,6 +130,14 @@ public class User {
 		return "User [id=" + id + ", firstName=" + firstName + ", lastName=" + lastName + ", email=" + email
 				+ ", password=" + password + ", dateJoined=" + dateJoined + ", role=" + role + ", team=" + team + "]";
 	}
+
+
+
+
+	public User orElseThrow(Object object) {
+		// TODO Auto-generated method stub
+		return null;
+	}
 	
 	
 	

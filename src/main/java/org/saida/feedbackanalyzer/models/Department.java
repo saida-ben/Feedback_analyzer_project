@@ -14,12 +14,9 @@ public class Department {
     private int id;
     private String name;
     
-    public Department() {
-		// TODO Auto-generated constructor stub
-	}
+    public Department() {}
 
 	public Department(String name) {
-		super();
 		this.name = name;
 	}
 

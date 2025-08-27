@@ -23,7 +23,6 @@ public class Category {
         this.name = name;
     }
 
-    // Getters & Setters
     public Long getId() { return id; }
     public void setId(Long id) { this.id = id; }
 

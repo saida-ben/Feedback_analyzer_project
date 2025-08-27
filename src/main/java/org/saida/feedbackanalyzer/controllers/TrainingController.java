@@ -2,9 +2,7 @@ package org.saida.feedbackanalyzer.controllers;
 
 import java.util.List;
 
-import org.saida.feedbackanalyzer.business.FeedbackService;
 import org.saida.feedbackanalyzer.business.TrainingService;
-import org.saida.feedbackanalyzer.models.Feedback;
 import org.saida.feedbackanalyzer.models.TrainingRecommendation;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.ResponseEntity;
@@ -31,5 +29,11 @@ public class TrainingController {
 		return service.getAllTraining();
 	}
 	
-
+	@PostMapping
+	public ResponseEntity<TrainingRecommendation> add(@RequestBody TrainingRecommendation tc){
+		service.addTraining(tc);
+		ResponseEntity<TrainingRecommendation> response = ResponseEntity.ok(tc);
+		return response;
+		
+	}
 }

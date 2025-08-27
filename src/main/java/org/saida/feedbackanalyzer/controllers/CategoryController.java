@@ -3,9 +3,7 @@ package org.saida.feedbackanalyzer.controllers;
 import java.util.List;
 
 import org.saida.feedbackanalyzer.business.CategorieService;
-import org.saida.feedbackanalyzer.business.FeedbackService;
 import org.saida.feedbackanalyzer.models.Category;
-import org.saida.feedbackanalyzer.models.Feedback;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.CrossOrigin;
@@ -31,4 +29,11 @@ public class CategoryController {
 		return service.getAllCategorys();
 	}
 
+	@PostMapping
+	public ResponseEntity<Category> add(@RequestBody Category category){
+		service.addCategory(category);
+		ResponseEntity<Category> response = ResponseEntity.ok(category);
+		return response;
+		
+	}
 }
