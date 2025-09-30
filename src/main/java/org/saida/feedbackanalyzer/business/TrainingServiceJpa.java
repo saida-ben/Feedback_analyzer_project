@@ -1,6 +1,7 @@
 package org.saida.feedbackanalyzer.business;
 
 import java.util.List;
+import java.util.Map;
 import java.util.Optional;
 
 import org.saida.feedbackanalyzer.models.TrainingRecommendation;
@@ -34,9 +35,10 @@ public class TrainingServiceJpa implements TrainingService{
 
 	@Override
 	public boolean addTraining(TrainingRecommendation tc) {
-		trainingRepo.save(tc);
-		return false;
+	    trainingRepo.save(tc);
+	    return true; // Retourner true en cas de succès
 	}
+
 
 	
 	
